@@ -1,7 +1,7 @@
 import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-TOKEN = "APNA_BOT_TOKEN_YAHAN"
+TOKEN = "7475271316:AAGbBmw7OQIlObb7Jjucx-xF7w5YQdYEV4E"
 bot = telebot.TeleBot(TOKEN)
 
 # /start command
